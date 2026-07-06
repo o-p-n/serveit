@@ -277,7 +277,7 @@ describe("files/cache", () => {
         spyWatchFS = mock.stub(
           _internals,
           "watchFs",
-          (_path: string | string[], _opts?: { recursive: boolean }) => {
+          (_path: string | string[], _opts?: { recursive?: boolean }) => {
             const entries: Deno.FsEvent[] = [
               {
                 kind: "modify",

@@ -119,7 +119,7 @@ export class FileCache {
   }
 }
 
-async function calculateETag(content: Uint8Array) {
+async function calculateETag(content: Uint8Array<ArrayBuffer>) {
   const digest = await crypto.subtle.digest("SHA-256", content);
   const hash = encodeHex(digest);
 
